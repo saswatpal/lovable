@@ -10,6 +10,7 @@ services:
       - "9010:5432"
     volumes:
       - lovable-pgvector-data:/var/lib/postgresql
+      - ./docker/postgres/init.sql:/docker-entrypoint-initdb.d/init.sql
     healthcheck:
       test: [ "CMD-SHELL", "pg_isready -U ${PSQL_USER} -d ${PSQL_DATABASE}" ]
       interval: 10s
@@ -28,6 +29,24 @@ services:
       - "9001:9001"    # Console
     volumes:
       - minio-data:/data
+
+  # One-shot: creates the buckets workspace-service expects. Nothing else does
+  # this, so a fresh minio-data volume would otherwise leave every upload failing.
+  minio-init:
+    image: pgsty/minio:latest
+    depends_on:
+      - minio
+    restart: "no"
+    entrypoint:
+      - /bin/sh
+      - -c
+      - >-
+        until mc alias set local http://minio:9000 "$$MINIO_ROOT_USER" "$$MINIO_ROOT_PASSWORD" >/dev/null 2>&1;
+        do sleep 1; done;
+        mc mb --ignore-existing local/projects local/templates
+    environment:
+      MINIO_ROOT_USER: ${MINIO_ROOT_USER}
+      MINIO_ROOT_PASSWORD: ${MINIO_ROOT_PASSWORD}
 
   redis:
     image: redis:8.10-alpine
