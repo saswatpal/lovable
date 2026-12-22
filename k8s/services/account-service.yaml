@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: account-service
-          image: docker.io/saspal02/lovable-account-service:latest
+          image: docker.io/saswatpal/lovable-account-service:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 9050

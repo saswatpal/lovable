@@ -4,7 +4,7 @@ spring:
 
   cloud:
     config.server.git:
-      uri: ${GITHUB_URI:https://github.com/saspal02/lovable-config-server}
+      uri: ${GITHUB_URI:https://github.com/saswatpal/lovable-config-server}
       username: ${GITHUB_USERNAME}
       password: ${GITHUB_CONFIG_PASSWORD}
       default-label: main

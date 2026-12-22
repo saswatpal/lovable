@@ -10,7 +10,7 @@ on:
 
 env:
   SERVICE_NAME: intelligence-service
-  IMAGE_NAME: saspal02/lovable-intelligence-service
+  IMAGE_NAME: saswatpal/lovable-intelligence-service
 
 permissions:
   id-token: write

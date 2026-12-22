@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: api-gateway
-          image: docker.io/saspal02/lovable-api-gateway:latest
+          image: docker.io/saswatpal/lovable-api-gateway:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 8080

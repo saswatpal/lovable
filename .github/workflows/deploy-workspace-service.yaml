@@ -10,7 +10,7 @@ on:
 
 env:
   SERVICE_NAME: workspace-service
-  IMAGE_NAME: saspal02/lovable-workspace-service
+  IMAGE_NAME: saswatpal/lovable-workspace-service
 
 permissions:
   id-token: write

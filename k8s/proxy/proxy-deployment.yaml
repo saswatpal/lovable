@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: lovable-me-proxy
-          image: docker.io/saspal02/lovable-me-proxy:latest
+          image: docker.io/saswatpal/lovable-me-proxy:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 80

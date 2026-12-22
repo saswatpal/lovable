@@ -9,7 +9,7 @@ on:
 
 env:
   SERVICE_NAME: lovable-frontend
-  IMAGE_NAME: saspal02/lovable-frontend
+  IMAGE_NAME: saswatpal/lovable-frontend
 
 permissions:
   id-token: write
