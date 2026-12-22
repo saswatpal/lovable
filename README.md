@@ -1,4 +1,4 @@
-# Lovable — distributed AI-Powered Vibe Coding Platform
+# Distributed AI vibe coding platform like(lovable/v0.dev)
 
 Describe what you want to build in natural language — Lovable generates, deploys, and previews working web applications in real time.
 
