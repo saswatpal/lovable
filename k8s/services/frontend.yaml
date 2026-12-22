@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: lovable-frontend
-          image: docker.io/saswatpal/lovable-frontend:latest
+          image: docker.io/saspal02/lovable-frontend:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 80

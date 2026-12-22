@@ -9,7 +9,7 @@ on:
 
 env:
   SERVICE_NAME: config-service
-  IMAGE_NAME: saswatpal/lovable-config-service
+  IMAGE_NAME: saspal02/lovable-config-service
 
 permissions:
   id-token: write

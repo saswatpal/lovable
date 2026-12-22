@@ -15,7 +15,7 @@ spec:
     spec:
       containers:
         - name: intelligence-service
-          image: docker.io/saswatpal/lovable-intelligence-service:latest
+          image: docker.io/saspal02/lovable-intelligence-service:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 9030

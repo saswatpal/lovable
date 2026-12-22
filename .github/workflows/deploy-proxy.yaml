@@ -9,7 +9,7 @@ on:
 
 env:
   SERVICE_NAME: lovable-me-proxy
-  IMAGE_NAME: saswatpal/lovable-me-proxy
+  IMAGE_NAME: saspal02/lovable-me-proxy
 
 permissions:
   id-token: write

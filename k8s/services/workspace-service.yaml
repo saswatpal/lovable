@@ -53,7 +53,7 @@ spec:
       serviceAccountName: workspace-service-account
       containers:
         - name: workspace-service
-          image: docker.io/saswatpal/lovable-workspace-service:latest
+          image: docker.io/saspal02/lovable-workspace-service:latest
           imagePullPolicy: Always
           ports:
             - containerPort: 9020
